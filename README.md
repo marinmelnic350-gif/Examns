@@ -1,6 +1,5 @@
 # LaMasă — Aplicație de rezervări la restaurant
 
-Proiect demonstrativ pentru Biletul de examen nr. 22, disciplina **Asistență în managementul proiectelor software**.
 
 ## Descriere
 Site web demonstrativ pentru un restaurant, cu pagină de prezentare, secțiune de meniu și formular de rezervare. Formularul validează câmpurile și afișează un mesaj de confirmare demonstrativ. Datele nu sunt salvate într-o bază de date.
