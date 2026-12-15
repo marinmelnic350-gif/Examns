@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant — Rezervări online</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">La<span>Masă</span></a>
+    <nav><a href="#despre">Despre</a><a href="#meniu">Meniu</a><a href="#rezervare">Rezervare</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Bucătărie modernă · Atmosferă caldă</p>
+        <h1>Rezervă-ți masa.<br><span>Noi pregătim restul.</span></h1>
+        <p>Planifică o experiență gustoasă la restaurantul nostru, simplu și rapid.</p>
+        <a class="button" href="#rezervare">Rezervă o masă</a>
+      </div>
+    </section>
+    <section id="despre" class="section">
+      <p class="eyebrow">Bine ai venit</p><h2>Un loc pentru momente frumoase</h2>
+      <p class="muted">Restaurantul LaMasă combină preparatele proaspete cu un spațiu confortabil pentru familie și prieteni.</p>
+    </section>
+    <section id="meniu" class="section menu">
+      <p class="eyebrow">Selecția noastră</p><h2>Din meniu</h2>
+      <div class="cards">
+        <article><div class="food-icon">🍝</div><h3>Paste cremoase</h3><p>Paste proaspete cu sos delicat.</p></article>
+        <article><div class="food-icon">🥗</div><h3>Salată mediteraneană</h3><p>Legume proaspete și ingrediente aromate.</p></article>
+        <article><div class="food-icon">🍰</div><h3>Desertul casei</h3><p>Un final dulce pentru fiecare masă.</p></article>
+      </div>
+    </section>
+    <section id="rezervare" class="section booking">
+      <div><p class="eyebrow">Rezervări</p><h2>Rezervă o masă</h2><p class="muted">Completează formularul, iar echipa noastră va putea confirma rezervarea.</p></div>
+      <form id="bookingForm">
+        <label>Nume complet<input id="name" type="text" placeholder="Numele tău" required></label>
+        <label>Email<input id="email" type="email" placeholder="email@exemplu.com" required></label>
+        <div class="form-row">
+          <label>Data<input id="date" type="date" required></label>
+          <label>Ora<input id="time" type="time" required></label>
+        </div>
+        <label>Număr persoane<select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+        <button class="button" type="submit">Trimite rezervarea</button>
+        <p id="message" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer>© 2026 LaMasă — Proiect demonstrativ pentru examenul Git.</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
