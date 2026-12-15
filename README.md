@@ -22,7 +22,7 @@ Deschide fișierul `index.html` într-un browser.
 
 ### 1. Clonarea repository-ului
 ```bash
-git clone https://github.com/USERNAME/Restaurant-Reservation-App.git
+git clone https://github.com/marinmelnic350-gif/Examns
 cd Restaurant-Reservation-App
 ```
 
